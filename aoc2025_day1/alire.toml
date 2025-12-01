@@ -1,0 +1,10 @@
+name = "aoc2025_day1"
+description = ""
+version = "0.1.0-dev"
+
+authors = ["Felix Glinka"]
+maintainers = ["Felix Glinka <devglinka@posteo.eu>"]
+maintainers-logins = ["fglinka"]
+licenses = "GPL-3.0-or-later"
+website = ""
+tags = []
